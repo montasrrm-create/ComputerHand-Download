@@ -10,7 +10,7 @@
 
 ### [⬇ تنزيل ComputerHand للويندوز](https://github.com/montasrrm-create/ComputerHand-Download/releases/latest/download/ComputerHand-Setup.exe)
 
-يعمل على Windows 10 أو 11 (64-bit)، وحجمه 42 MB، ولا يحتاج إلى تثبيت أي شيء آخر.
+يعمل على Windows 10 وWindows 11 (نسخة 64 بت)، وحجمه 42 ميجابايت، ولا يحتاج إلى تثبيت أي شيء آخر.
 
 ![يستخدم ComputerHand الحاسبة، وحول الشاشة إطار برتقالي](images/working.png)
 
