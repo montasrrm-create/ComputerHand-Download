@@ -4,7 +4,7 @@
 
 ComputerHand gives the AI app you already use a hand on your Windows PC. You ask in plain words; it opens programs, clicks, types and fills in settings while you watch.
 
-It works with **Antigravity, Claude Code, Codex, Cursor, Gemini CLI and OpenCode**, and it is free.
+It works with **Antigravity, Claude Code, Codex, Cursor, Gemini CLI and OpenCode**, and it is **free for personal use**.
 
 ### [⬇ Download ComputerHand for Windows](https://github.com/montasrrm-create/ComputerHand-Download/releases/latest/download/ComputerHand-Setup.exe)
 
@@ -66,3 +66,9 @@ You can also open ComputerHand from the Start menu and ask it directly, without 
 **Install without a window:** `ComputerHand-Setup.exe /S`
 
 **Check the file:** its SHA-256 is in `SHA256SUMS.txt` on the [download page](https://github.com/montasrrm-create/ComputerHand-Download/releases/latest).
+
+## License
+
+ComputerHand is free for personal, non-commercial use. Without written permission you may not use it in a business or for paid work, sell it, share copies of it, rename it, build it into another product or service, or try to extract its source code. Sharing the link to this page is welcome.
+
+The full terms are in [LICENSE](LICENSE). They apply from version 1.3.1. For business use, [open an issue](https://github.com/montasrrm-create/ComputerHand-Download/issues).

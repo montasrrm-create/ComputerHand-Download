@@ -6,7 +6,7 @@
 
 يتيح ComputerHand لبرنامج الذكاء الاصطناعي الذي تستخدمه أن يشغّل جهازك بنفسه. اطلب ما تريد بكلامك العادي، فيفتح البرامج ويضغط ويكتب ويضبط الإعدادات وأنت تشاهد.
 
-يعمل مع **Antigravity وClaude Code وCodex وCursor وGemini CLI وOpenCode**، وهو مجاني.
+يعمل مع **Antigravity وClaude Code وCodex وCursor وGemini CLI وOpenCode**، وهو **مجاني للاستخدام الشخصي**.
 
 ### [⬇ تنزيل ComputerHand للويندوز](https://github.com/montasrrm-create/ComputerHand-Download/releases/latest/download/ComputerHand-Setup.exe)
 
@@ -64,5 +64,11 @@
 **التحديث:** عند صدور إصدار جديد يخبرك برنامج الذكاء الاصطناعي ويسألك قبل تثبيته.
 
 **الإزالة:** إعدادات Windows ثم **Installed apps** ثم ComputerHand.
+
+## شروط الاستخدام
+
+البرنامج مجاني للاستخدام الشخصي غير التجاري. ولا يجوز دون إذن مكتوب أن تستخدمه في شركة أو في عمل مدفوع، أو تبيعه، أو تنشر نسخًا منه، أو تغيّر اسمه، أو تدمجه في منتج أو خدمة أخرى، أو تحاول استخراج الكود. أما مشاركة رابط هذه الصفحة فمرحّب بها.
+
+النص الكامل في [ملف الرخصة](LICENSE)، ويسري من الإصدار 1.3.1. لاستخدامه في شركة [اطلب الإذن من هنا](https://github.com/montasrrm-create/ComputerHand-Download/issues).
 
 </div>
